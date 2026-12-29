@@ -1,93 +1,65 @@
-<!-- ⚠️ Mahmoud: ابحث عن REPLACE_ME وبدّلها بلينكاتك (LinkedIn / Portfolio / Email) -->
-
-<!-- ===================== HERO BANNER (animated) ===================== -->
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,50:9D7CD8,100:BB9AF7&height=220&section=header&text=Mahmoud%20Amr&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Web%20Designer%20%C2%B7%20Developer&descAlignY=60&descSize=20&v=3" alt="Mahmoud Amr"/>
-
-<a href="https://github.com/Z4YT0N">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=BB9AF7&center=true&vCenter=true&width=720&lines=I+craft+modern+Web3+experiences;Award-winning+aesthetics+%C2%B7+motion+%C2%B7+3D;Turning+ideas+into+immersive+websites" alt="typing" />
-</a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/REPLACE_ME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://REPLACE_ME"><img src="https://img.shields.io/badge/Portfolio-9D7CD8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:REPLACE_ME@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=Z4YT0N&style=for-the-badge&color=BB9AF7&label=PROFILE+VIEWS" alt="views"/>
-
+  <img src="assets/hero.svg" width="100%" alt="Mahmoud Amr - Creative Developer, founder of FortuneCode"/>
 </div>
 
-<!-- ===================== ABOUT ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2&width=100%" alt="divider"/>
+<div align="center">
+  <a href="https://fortunecode.org"><img src="https://img.shields.io/badge/FortuneCode-22d3ee?style=for-the-badge&logo=vercel&logoColor=07070d" alt="FortuneCode"/></a>
+  <a href="https://github.com/Z4YT0N?tab=repositories"><img src="https://img.shields.io/badge/Repositories-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+  <img src="https://img.shields.io/badge/Based_in-Egypt-f43f5e?style=for-the-badge" alt="Egypt"/>
+  <img src="https://img.shields.io/badge/Languages-English_%C2%B7_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-0d0d1a?style=for-the-badge" alt="English, Arabic"/>
+</div>
 
-## 👨‍💻 &nbsp; About Me
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<img align="right" width="38%" src="https://raw.githubusercontent.com/Z4YT0N/Z4YT0N/output/github-contribution-grid-snake-dark.svg" alt="snake"/>
+## About
+
+I run **FortuneCode**, an agency that builds websites, software and mobile apps. I design and code the whole thing: interface, motion, backend, deploy.
 
 ```ts
 const mahmoud = {
-  role:    "Creative Web Designer & Developer",
-  focus:   ["immersive UX", "motion design", "3D / WebGL"],
-  vibe:    "Awwwards / FWA standard",
-  stack:   ["Next.js", "React", "Three.js", "GSAP"],
-  langs:   ["English", "العربية"],
-  motto:   "Beauty that loads fast and converts.",
+  role:   "Full-stack developer / creative developer",
+  focus:  ["immersive UX", "motion", "3D / WebGL", "ERP and dashboards"],
+  stack:  ["TypeScript", "React", "Next.js", "Node", "Postgres"],
+  builds: ["websites", "software", "mobile apps"],
+  speaks: ["English", "العربية"],
+  motto:  "Beauty that loads fast and converts.",
 };
 ```
 
-- 🌐 I design & build **modern, immersive web experiences** that feel premium.
-- ✨ Obsessed with **motion & micro-interactions** and scroll-driven storytelling.
-- 🧊 I bring **interactive 3D / WebGL** depth into the browser.
-- 🏆 I study **250+ award-winning sites** to keep my craft razor-sharp.
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<br clear="right"/>
+## Stack
 
-<!-- ===================== TECH STACK ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2&width=100%" alt="divider"/>
+<img src="assets/stack.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, Postgres, Tailwind, Three.js, GSAP and more"/>
 
-## 🧰 &nbsp; Tech Stack
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<div align="center">
+## Selected public work
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,threejs,tailwind,figma,nodejs,html,css,git,vercel&theme=dark&perline=12" alt="skills"/>
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/Z4YT0N/fortune-reels"><img src="assets/card-1.svg" width="100%" alt="fortune-reels"/></a></td>
+    <td width="50%"><a href="https://github.com/Z4YT0N/luma-webos-launcher"><img src="assets/card-2.svg" width="100%" alt="luma-webos-launcher"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Z4YT0N/dev-server-manager"><img src="assets/card-3.svg" width="100%" alt="dev-server-manager"/></a></td>
+    <td width="50%"><a href="https://github.com/Z4YT0N/Malware-analysis-Tool"><img src="assets/card-4.svg" width="100%" alt="Malware-analysis-Tool"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Z4YT0N/OpenGrokBot"><img src="assets/card-5.svg" width="100%" alt="OpenGrokBot"/></a></td>
+    <td width="50%"><a href="https://github.com/Z4YT0N/awwwards-skill"><img src="assets/card-6.svg" width="100%" alt="awwwards-skill"/></a></td>
+  </tr>
+</table>
 
-</div>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<!-- ===================== STATS ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2&width=100%" alt="divider"/>
-
-## 📊 &nbsp; GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://z4yt0n-stats.vercel.app/api?username=Z4YT0N&show_icons=true&count_private=true&hide_border=true&title_color=BB9AF7&icon_color=7AA2F7&text_color=c0caf5&bg_color=1a1b27" alt="stats"/>
-<img height="165" src="https://z4yt0n-stats.vercel.app/api/top-langs/?username=Z4YT0N&layout=compact&hide_border=true&title_color=BB9AF7&text_color=c0caf5&bg_color=1a1b27" alt="top langs"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Z4YT0N&hide_border=true&background=1a1b27&ring=BB9AF7&fire=7AA2F7&currStreakLabel=BB9AF7" alt="streak"/>
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Z4YT0N&bg_color=1a1b27&color=c0caf5&line=BB9AF7&point=7AA2F7&area=true&area_color=9D7CD8&hide_border=true" alt="activity graph"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Z4YT0N&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="trophies"/>
-
-</div>
-
-<!-- ===================== FOOTER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2&width=100%" alt="divider"/>
+## Activity
 
 <div align="center">
-
-### 💬 Got a project that deserves to stand out?
-
-<a href="https://www.linkedin.com/in/REPLACE_ME"><img src="https://img.shields.io/badge/Let's_Talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:REPLACE_ME@example.com"><img src="https://img.shields.io/badge/Start_a_Project-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,50:9D7CD8,100:7AA2F7&height=120&section=footer&text=Designing%20the%20web,%20one%20experience%20at%20a%20time&fontSize=16&fontColor=ffffff&fontAlignY=75" alt="footer"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Z4YT0N/Z4YT0N/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/Z4YT0N/Z4YT0N/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
+  </picture>
 </div>
+
+<img src="assets/footer.svg" width="100%" alt="Let's build something unforgettable"/>
