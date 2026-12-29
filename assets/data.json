@@ -1,8 +1,44 @@
 {
  "followers": 4,
- "public_repos": 14,
- "stars": 98,
+ "public_repos": 18,
+ "stars": 107,
  "repos": [
+  {
+   "name": "devcraft",
+   "lang": "TypeScript",
+   "stars": 0,
+   "size": 731,
+   "pushed": "2026-12-29T04:37:36Z",
+   "desc": "Developer portfolio template built from a Figma design with Next.js and Tailwind CSS",
+   "fork": false
+  },
+  {
+   "name": "scrollcast",
+   "lang": "JavaScript",
+   "stars": 0,
+   "size": 32,
+   "pushed": "2026-12-29T04:37:30Z",
+   "desc": "Chrome extension that records a cinematic auto-scroll video of any website",
+   "fork": false
+  },
+  {
+   "name": "volume-boost",
+   "lang": "Python",
+   "stars": 0,
+   "size": 12,
+   "pushed": "2026-12-29T04:37:22Z",
+   "desc": "Windows tray app that boosts system volume up to 400% with Equalizer APO",
+   "fork": false
+  },
+  {
+   "name": "nutq",
+   "lang": "Rust",
+   "stars": 1,
+   "size": 366,
+   "pushed": "2026-12-29T04:37:09Z",
+   "desc": "Arabic-first voice typing for Windows. Runs fully offline.",
+   "fork": false
+  },
   {
    "name": "fortune-reels",
    "lang": "JavaScript",
@@ -15,7 +51,7 @@
   {
    "name": "luma-webos-launcher",
    "lang": null,
-   "stars": 0,
+   "stars": 1,
    "size": 123906,
    "pushed": "2026-11-22T16:33:46Z",
    "desc": "LG webOS TV launcher: a fast, remote-first home screen with live video wallpapers, widgets, Jellyfin, Moonlight game streaming and Home Assistant. Native Rust + OpenGL ES.",
@@ -24,7 +60,7 @@
   {
    "name": "Malware-analysis-Tool",
    "lang": "Python",
-   "stars": 0,
+   "stars": 1,
    "size": 1328,
    "pushed": "2026-10-01T16:40:55Z",
    "desc": "\ud83d\udd0d GUI malware analysis tool (Python) with VirusTotal integration \u2014 scans suspicious executables & documents and generates detailed reports. Bilingual UI (EN/AR).",
@@ -33,86 +69,50 @@
   {
    "name": "dev-server-manager",
    "lang": "JavaScript",
-   "stars": 1,
+   "stars": 2,
    "size": 1453,
    "pushed": "2026-10-01T16:38:39Z",
    "desc": "One window, every dev server on your machine. Auto-detects Next.js / Vite / Webpack / Nuxt / npm run dev / nodemon. Tiny (1.7 MB, ~26 MB RAM) \u2014 for devs juggling too many projects at once.",
-   "fork": false
-  },
-  {
-   "name": "awwwards-skill",
-   "lang": "JavaScript",
-   "stars": 17,
-   "size": 1379,
-   "pushed": "2026-10-01T16:37:54Z",
-   "desc": "Claude Code skill for building award-winning websites \u2014 14 commands, design system enforcement, Arabic typography, anti-AI-slop rules",
-   "fork": false
-  },
-  {
-   "name": "awwwards-collection",
-   "lang": "HTML",
-   "stars": 39,
-   "size": 353184,
-   "pushed": "2026-10-01T16:37:33Z",
-   "desc": "257 curated creative web projects: Awwwards SOTD clones, WebGL, 3D, SaaS, and agency sites. Reference collection for AI-assisted web development.",
-   "fork": false
-  },
-  {
-   "name": "OpenGrokBot",
-   "lang": "TypeScript",
-   "stars": 41,
-   "size": 13129,
-   "pushed": "2026-10-01T16:11:27Z",
-   "desc": "Open-source Grok Bot alternative: your own AI company in a group chat. Employees with personas that talk to you and to each other, on Claude / ChatGPT (Codex) / Gemini subscriptions or any API (Kimi, OpenRouter, Ollama). Free, local, MIT.",
-   "fork": false
-  },
-  {
-   "name": "Desalab",
-   "lang": "HTML",
-   "stars": 0,
-   "size": 1276,
-   "pushed": "2026-10-01T16:10:13Z",
-   "desc": "\u2600\ufe0f Solar Desalination Simulator \u2014 interactive web app for simulating solar desalination, with real-time charts, multiple absorber shapes, and efficiency/mass-flux calculations.",
    "fork": false
   }
  ],
  "log": [
   {
-   "sha": "40d4319",
-   "msg": "fix(capture): the local page server serves this project only",
-   "date": "2026-12-24T09:13:20Z",
-   "repo": "fortune-reels"
+   "sha": "e18c758",
+   "msg": "docs: credit the design and assets",
+   "date": "2026-12-29T04:36:09Z",
+   "repo": "devcraft"
   },
   {
-   "sha": "ffd883b",
-   "msg": "docs(content): the owner's six-beat script structure",
-   "date": "2026-12-24T07:47:03Z",
-   "repo": "fortune-reels"
+   "sha": "03a2bfb",
+   "msg": "docs: add MIT license",
+   "date": "2026-12-29T04:36:09Z",
+   "repo": "scrollcast"
   },
   {
-   "sha": "fe37aa9",
-   "msg": "feat(reel 033): the button film with no script, a seamless loop",
-   "date": "2026-12-24T07:35:35Z",
-   "repo": "fortune-reels"
+   "sha": "c5e4643",
+   "msg": "docs: add English summary and MIT license",
+   "date": "2026-12-29T04:36:09Z",
+   "repo": "volume-boost"
   },
   {
-   "sha": "48bc306",
-   "msg": "feat(reel 032): the same button, once with Flow surfaces and once in code",
-   "date": "2026-12-24T07:17:04Z",
-   "repo": "fortune-reels"
+   "sha": "4ab8186",
+   "msg": "chore: add work from 2026-12-28 (.gitignore)\r",
+   "date": "2026-12-28T20:59:59Z",
+   "repo": "devcraft"
   },
   {
-   "sha": "b677107",
-   "msg": "feat(tools): hear.py and green_check.py, the two checks used on the finished film",
-   "date": "2026-12-24T06:17:21Z",
-   "repo": "fortune-reels"
+   "sha": "93baa3b",
+   "msg": "chore: add work from 2026-12-28 (.gitignore)\r",
+   "date": "2026-12-28T20:50:54Z",
+   "repo": "scrollcast"
   },
   {
-   "sha": "6fb0d0d",
-   "msg": "feat(reels): 031 without the old voice, and one clearer line",
-   "date": "2026-12-23T01:47:14Z",
-   "repo": "fortune-reels"
+   "sha": "ca859d2",
+   "msg": "chore: add work from 2026-12-28 (.gitignore)\r",
+   "date": "2026-12-28T20:50:03Z",
+   "repo": "volume-boost"
   }
  ],
- "built": "2026-12-29T04:26:34.504588+00:00"
+ "built": "2026-12-29T15:04:35.530071+00:00"
 }
