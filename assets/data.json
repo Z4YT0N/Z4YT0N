@@ -1,8 +1,17 @@
 {
  "followers": 4,
- "public_repos": 18,
+ "public_repos": 19,
  "stars": 109,
  "repos": [
+  {
+   "name": "fortune-starter",
+   "lang": "TypeScript",
+   "stars": 0,
+   "size": 1266,
+   "pushed": "2026-12-31T09:00:22Z",
+   "desc": "Free, Arabic-first starter kit for Saudi business systems: accounts, permissions, invoicing with ZATCA phase-one QR, reports. Next.js 16, Postgres, RTL.",
+   "fork": false
+  },
   {
    "name": "devcraft",
    "lang": "TypeScript",
@@ -65,54 +74,45 @@
    "pushed": "2026-10-01T16:40:55Z",
    "desc": "\ud83d\udd0d GUI malware analysis tool (Python) with VirusTotal integration \u2014 scans suspicious executables & documents and generates detailed reports. Bilingual UI (EN/AR).",
    "fork": false
-  },
-  {
-   "name": "dev-server-manager",
-   "lang": "JavaScript",
-   "stars": 2,
-   "size": 1453,
-   "pushed": "2026-10-01T16:38:39Z",
-   "desc": "One window, every dev server on your machine. Auto-detects Next.js / Vite / Webpack / Nuxt / npm run dev / nodemon. Tiny (1.7 MB, ~26 MB RAM) \u2014 for devs juggling too many projects at once.",
-   "fork": false
   }
  ],
  "log": [
   {
-   "sha": "e18c758",
-   "msg": "docs: credit the design and assets",
-   "date": "2026-12-29T04:36:09Z",
-   "repo": "devcraft"
+   "sha": "d741d4d",
+   "msg": "Say what CI proves about deployment, and show its state",
+   "date": "2026-12-31T09:00:17Z",
+   "repo": "fortune-starter"
   },
   {
-   "sha": "03a2bfb",
-   "msg": "docs: add MIT license",
-   "date": "2026-12-29T04:36:09Z",
-   "repo": "scrollcast"
+   "sha": "8cb4990",
+   "msg": "Make the release tools start on a server, and test them there",
+   "date": "2026-12-31T08:54:23Z",
+   "repo": "fortune-starter"
   },
   {
-   "sha": "c5e4643",
-   "msg": "docs: add English summary and MIT license",
-   "date": "2026-12-29T04:36:09Z",
-   "repo": "volume-boost"
+   "sha": "94bea15",
+   "msg": "Publish the kit under the MIT licence",
+   "date": "2026-12-31T08:46:12Z",
+   "repo": "fortune-starter"
   },
   {
-   "sha": "4ab8186",
-   "msg": "chore: add work from 2026-12-28 (.gitignore)\r",
-   "date": "2026-12-28T20:59:59Z",
-   "repo": "devcraft"
+   "sha": "ac392b6",
+   "msg": "Count IPv6 callers by their network in rate limits",
+   "date": "2026-12-29T21:22:19Z",
+   "repo": "fortune-starter"
   },
   {
-   "sha": "93baa3b",
-   "msg": "chore: add work from 2026-12-28 (.gitignore)\r",
-   "date": "2026-12-28T20:50:54Z",
-   "repo": "scrollcast"
+   "sha": "cd4306d",
+   "msg": "Close the findings of the second security review",
+   "date": "2026-12-29T21:16:03Z",
+   "repo": "fortune-starter"
   },
   {
-   "sha": "ca859d2",
-   "msg": "chore: add work from 2026-12-28 (.gitignore)\r",
-   "date": "2026-12-28T20:50:03Z",
-   "repo": "volume-boost"
+   "sha": "39d4143",
+   "msg": "Keep the English company name optional when create-admin has no terminal",
+   "date": "2026-12-29T20:58:17Z",
+   "repo": "fortune-starter"
   }
  ],
- "built": "2026-12-31T06:27:57.471457+00:00"
+ "built": "2026-12-31T19:53:26.650529+00:00"
 }
